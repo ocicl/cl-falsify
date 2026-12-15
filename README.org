@@ -4,6 +4,6 @@ A Scientific Debugging test framework in portable CL
 
 |---------+------------------------------------------------------------|
 | source  | git:https://github.com/thephoeron/cl-falsify.git          |
-| commit  | 4f5a8be                                                    |
+| commit  | ec974d9                                                    |
 | systems | cl-falsify                                                |
 |---------+------------------------------------------------------------|
